@@ -1,0 +1,4 @@
+joblib
+category_encoders==2.9.0
+lightgbm
+scikit-learn
