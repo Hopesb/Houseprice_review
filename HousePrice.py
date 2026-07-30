@@ -4,6 +4,7 @@ import streamlit as st
 import joblib
 
 st.header("House Price Prediction")
+st.write("Predicting House price using the LGBMRegressor")
 st.divider()
 
 def predict(sqft_basement: int, yr_built: int, sqft_above: int, sqft_living: int, city: str, statezip: str, model_path):
